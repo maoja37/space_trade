@@ -1,0 +1,90 @@
+name: space_trade_test
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  cached_network_image: ^3.4.1
+  fpdart: ^1.1.1
+  freezed_annotation: ^2.4.1
+  carousel_slider: ^5.1.1
+  dio: ^5.9.0
+  equatable: ^2.0.7
+  flutter_svg: ^2.2.0
+  get_it: ^8.2.0
+  injectable: ^2.5.1
+  provider: ^6.1.5+1
+  shared_preferences: ^2.5.3
+  flutter_gen: ^5.11.0
+  device_preview: 1.2.0
+  iconsax: ^0.0.8
+  url_launcher: ^6.3.2
+  pinput: ^5.0.1
+  flutter_bloc: ^9.1.1
+  pretty_dio_logger: ^1.4.0
+  fluttertoast: ^8.2.12
+  json_annotation: ^4.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  freezed: ^2.4.1
+  build_runner: ^2.5.4
+
+  injectable_generator: ^2.7.0
+  flutter_gen_runner: ^5.11.0
+  json_serializable: ^6.9.5
+
+
+
+flutter_gen:
+  output: lib/gen/ 
+  # line_length: 80 # Optional
+
+  # Optional
+  integrations:
+    image: true
+    flutter_svg: true
+    rive: true
+    lottie: true
+
+flutter:
+
+
+  uses-material-design: true
+
+  assets:
+    - assets/icons/pngs/
+    - assets/icons/svgs/
+    - assets/images/pngs/
+    - assets/images/svgs/
+
+  fonts:
+    # - family: Schyler
+    #   fonts:
+    #     - asset: fonts/Schyler-Regular.ttf
+    #     - asset: fonts/Schyler-Italic.ttf
+    #       style: italic
+    - family: Clash Display
+      fonts:
+        - asset: fonts/ClashDisplay-Regular.otf
+          weight: 400
+        - asset: fonts/ClashDisplay-Medium.otf
+          weight: 500
+        - asset: fonts/ClashDisplay-Semibold.otf
+          weight: 600
+        - asset: fonts/ClashDisplay-Bold.otf
+          weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
